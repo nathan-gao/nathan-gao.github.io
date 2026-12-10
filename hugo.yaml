@@ -1,3 +1,41 @@
-baseURL: https://example.org/
+baseURL: https://nathan-gao.github.io/
 locale: en-us
-title: My New Hugo Project
+title: Nathan Gao
+theme: PaperMod
+
+enableRobotsTXT: true
+
+pagination:
+  pagerSize: 10
+
+outputs:
+  home: [HTML, RSS, JSON]   # JSON is needed for the search page
+
+params:
+  env: production
+  description: "Nathan Gao's personal site"
+  author: Nathan Gao
+  defaultTheme: auto        # follows the visitor's light/dark setting
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+
+  homeInfoParams:
+    Title: "Hi there 👋"
+    Content: Welcome to my blog.
+
+  socialIcons:
+    - name: github
+      url: https://github.com/nathan-gao
+
+menu:
+  main:
+    - name: Posts
+      url: /posts/
+      weight: 10
+    - name: Search
+      url: /search/
+      weight: 20
+    - name: Tags
+      url: /tags/
+      weight: 30
